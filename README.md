@@ -42,10 +42,9 @@ The first run of an embedding model downloads it, so it needs internet.
 
 - `courses.csv`: course number, title, description, level, prerequisites
 - `queries.py`: 30 queries, taken courses and first-round judgments
-- `judgments_new2.csv`: later judgments
 - `overlap_sheet.csv`, `my_scores.csv`: the two annotators' scores for the agreement sample
 - `runs.json`: top 10 per query for each system
-- `error_cases_filled.csv`: failure cases with explanations for ten of them
+- `error_cases_reasoned.csv`: failure cases with explanations for ten of them
 - `final_report.pdf`: report with profiles, narratives and judgments
 
 ## Judging scale
