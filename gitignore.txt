@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+judge_sheet.csv
+error_cases.csv
